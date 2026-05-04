@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* 
+npx @tailwindcss/cli -i ./src/css/App.css -o ./src/css/Master.css --watch
+ */
+
+
+
+@theme{
+    --color-White:#FFF;
+    --color-Black:#000;
+    --color-Primary-Blue:#0F6FEC;
+    --color-Primary-Bg:#EFF2F6;
+    --color-Icon-Green:#0CBC87;
+    --color-Icon-Blue:#4F9EF8;
+    --color-Icon-Red:#D6293E;
+    --color-Icon-Yellow:#F7C32E;
+}
